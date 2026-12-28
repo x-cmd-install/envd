@@ -38,22 +38,22 @@ Total: **22,840** lines of code across **267** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,255 · **Forks**: 170 · **Open issues**: 536 · **Contributors**: 66
+- **Stars**: 2,255 · **Forks**: 171 · **Open issues**: 536 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 155 · **Merged PRs**: 1224 · **Open PRs**: 27 · **Closed issues**: 421 · **Open issues**: 115 · **Commits**: 1226
+- **Releases**: 155 · **Merged PRs**: 1224 · **Open PRs**: 28 · **Closed issues**: 421 · **Open issues**: 115 · **Commits**: 1226
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 7 | 0 | 0 | 1 |
-| 90d | 2026-09-28 | 1 | 4 | 7 | 0 | 0 | 4 |
-| last180d | 2026-06-30 | 2 | 10 | 10 | 0 | 1 | 10 |
-| 360d | 2026-01-01 | 4 | 23 | 17 | 1 | 2 | 24 |
-| last720d | 2025-01-06 | 26 | 112 | 19 | 4 | 3 | 113 |
+| 30d | 2026-11-28 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 8 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 1 | 4 | 8 | 0 | 0 | 1 |
+| last180d | 2026-07-01 | 2 | 10 | 11 | 0 | 1 | 10 |
+| 360d | 2026-01-02 | 4 | 23 | 18 | 1 | 2 | 22 |
+| last720d | 2025-01-07 | 26 | 112 | 20 | 4 | 3 | 113 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for envd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:40:21Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:15Z._
